@@ -1,0 +1,11 @@
+# Output of tests/reproduce_check.py on a Kaggle GPU (kernel kaggle-account-1/wfr-release-repro-check, 2026-10-17)
+e1: compared 40 checkpoints
+e2: compared 48 checkpoints
+wander: compared 24 checkpoints
+checks2: compared 17 outputs
+{
+ "failures": [],
+ "max_relative_difference": 0.0
+}
+REPRODUCTION CHECK: PASS
+exit code 0

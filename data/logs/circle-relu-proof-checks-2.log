@@ -1,0 +1,24 @@
+[{"stream_name":"stdout","time":5.999631717,"data":"{\"C1_L_s_H\": \"0\"}\n"}
+,{"stream_name":"stdout","time":6.0044719,"data":"{\"C1_H_bc[H(0),H'(0),H(l),H'(l)]\": [\"0\", \"1\", \"0\", \"0\"]}\n"}
+,{"stream_name":"stdout","time":6.539179,"data":"{\"C2_uxx0_minus_intHf_f=1\": [0.0, 0.0, 0.0, 6.938893903907228e-17, 0.0]}\n"}
+,{"stream_name":"stdout","time":7.32995244,"data":"{\"C2_uxx0_minus_intHf_f=s\": [-1.7763568394002505e-14, 8.881784197001252e-16, 2.220446049250313e-16, -2.220446049250313e-16, -1.1102230246251565e-16]}\n"}
+,{"stream_name":"stdout","time":7.619902447,"data":"{\"C3_intH_minus_h\": [0.0, 0.0, 0.0, 0.0, -7.796343665038751e-17]}\n"}
+,{"stream_name":"stdout","time":7.663885122,"data":"{\"C3_hprime_minus_4Y/(l+sin)^2\": \"0\"}\n"}
+,{"stream_name":"stdout","time":7.6913294,"data":"{\"C4_min_H_grid_positive\": true}\n"}
+,{"stream_name":"stdout","time":7.915250262,"data":"{\"C5_g'''(0+)_minus_formula\": [-1.582067810090848e-15, -4.440892098500626e-16, -2.220446049250313e-16, 0.0]}\n"}
+,{"stream_name":"stdout","time":8.021338668,"data":"{\"C5_g''(0)_minus_h\": [6.661338147750939e-16, 2.220446049250313e-16, 0.0, -7.796343665038751e-17]}\n"}
+,{"stream_name":"stdout","time":8.143525671999999,"data":"{\"C6_g_pi'_minus_(pi-2x)sinx/pi\": \"0\"}\n"}
+,{"stream_name":"stdout","time":8.174510198,"data":"{\"C7_sign_changes_g'_(expect_1)\": [1, 1, 1, 1, 1, 1, 1]}\n"}
+,{"stream_name":"stdout","time":8.174568411,"data":"{\"C8_ngon_mass_relerr_n1..12\": [0.0, 0.0, 1.6682675185863356e-16, 0.0, 0.0, 3.33102135111607e-16, 1.9430008281800697e-16, 2.2205199320331546e-16, 6.245134038577285e-16, 8.326785867988722e-16, 6.106283279960934e-16, 4.996036313506207e-16]}\n"}
+,{"stream_name":"stdout","time":8.17700299,"data":"{\"C9_kappahat_m0..3\": [1.2732395447351625, 0.14147106052612915, 0.005658842421045234, 0.0010393792201919315]}\n"}
+,{"stream_name":"stdout","time":8.177039522,"data":"{\"C9_relerr_vs_c1/(1-4m^2)^2\": [1.743934249004316e-16, 3.92385206025971e-16, 1.1648935803896015e-14, 3.6717990633333055e-14]}\n"}
+,{"stream_name":"stdout","time":8.177047094,"data":"{\"C10_E(f_A)_m*=1\": 0.14867881635766222}\n"}
+,{"stream_name":"stdout","time":8.177052099,"data":"{\"C11_sym4_coincident_mass\": 0.8110107174278087}\n"}
+,{"stream_name":"stdout","time":8.177056716,"data":"{\"done\": true}\n"}
+,{"stream_name":"stderr","time":11.287591352,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":11.287631945,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":11.684878967,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":11.684920108,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":13.449435236,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":14.745049266,"data":"[NbConvertApp] Writing 306282 bytes to __results__.html\n"}
+]
